@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "demo": {
+      "command": "uv",
+      "args": ["run", "python", "examples/demo_mcp_server.py"]
+    }
+  }
+}
