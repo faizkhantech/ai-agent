@@ -73,7 +73,7 @@ are turned into error observations by the registry, so one bad call never takes 
 Requires Python 3.11+ and [uv](https://docs.astral.sh/uv/).
 
 ```bash
-git clone https://github.com/FaizKhan8957/ai-agent.git
+git clone https://github.com/faizkhantech/ai-agent.git
 cd ai-agent
 uv sync
 
@@ -239,7 +239,7 @@ uv run ai-agent run "..." --mcp-config examples/mcp_servers.json
 }
 ```
 
-The second entry above connects [mcp-tool-server](https://github.com/FaizKhan8957/mcp-tool-server),
+The second entry above connects [mcp-tool-server](https://github.com/faizkhantech/mcp-tool-server),
 which gives the agent sandboxed files, data, HTTP, SQLite and git tools; replace the path with your
 checkout. Several servers can be connected at once, and their tools sit side by side in the registry.
 
